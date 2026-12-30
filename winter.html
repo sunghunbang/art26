@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>겨울방학 미술과 방과후 수업 안내</title>
+<style>
+:root{--ink:#1f1f1f;--sub:#5f6368;--line:#dadce0;--bg:#f8f9fa;--card:#fff;--go:#0b57d0;
+ --seo:#c5221f;--jo:#a14f00;--han:#137333;--dra:#1967d2;--dis:#8430ce}
+*{box-sizing:border-box;margin:0}
+html{scroll-padding-top:76px}
+body{font-family:"Google Sans","Noto Sans KR",Roboto,"Apple SD Gothic Neo","Noto Sans KR","Noto Sans CJK KR","Malgun Gothic",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;font-size:16px;word-break:keep-all;overflow-wrap:anywhere}
+.w{max-width:680px;margin:0 auto;padding:0 16px}
+header{background:var(--go);color:#fff;padding:26px 0 22px}
+h1{font-size:25px;line-height:1.3;letter-spacing:-.02em;text-wrap:balance}
+header p{margin-top:6px;font-size:15px;color:#d5e0e8}
+.rule{background:#fff6e2;border-bottom:1px solid #ecd9ab;padding:18px 0}
+.rule h2{font-size:17px;margin-bottom:8px}
+.rule dl>div{display:grid;grid-template-columns:92px 1fr;gap:10px;padding:7px 0;font-size:15px;line-height:1.5}
+.rule dl>div+div{border-top:1px solid #ecd9ab}
+.rule dt{font-weight:700;color:#7a4a00}.rule dd{margin:0}
+.duty{font-size:15px;font-weight:700}
+.todo{background:#fff6e2;border:1px solid #ecd9ab;border-radius:10px;padding:10px 12px;font-size:15px;margin-bottom:10px}
+.pick{background:var(--card);border-bottom:1px solid var(--line);padding:18px 0}
+.pick h2{font-size:17px}
+.pick .h{font-size:14px;color:var(--sub);margin-top:10px}
+.pick .grid{margin-top:12px}
+.grades{display:flex;gap:8px;margin-top:10px}
+.grades button{flex:1;font:inherit;font-size:15px;font-weight:700;min-height:44px;border:1.5px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);cursor:pointer}
+.grades button[aria-pressed=true]{background:var(--go);border-color:var(--go);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.grid button{font:inherit;text-align:center;min-height:52px;padding:8px 4px;border:1.5px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);cursor:pointer;font-weight:700;font-size:16px;line-height:1.35}
+.grid small{display:block;font-weight:400;font-size:13px;color:var(--sub)}
+.grid button[aria-pressed=true]{background:var(--c);border-color:var(--c);color:#fff}
+.grid button[aria-pressed=true] small{color:#fff}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #e8a33d;outline-offset:2px}
+nav{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+#days{display:flex;gap:6px;overflow-x:auto;padding-top:8px;padding-bottom:8px}
+#days a{flex:none;min-width:46px;text-align:center;text-decoration:none;color:var(--ink);border-radius:9px;padding:4px 6px;font-weight:700;font-size:15px;line-height:1.3}
+#days a span{display:block;font-size:12px;font-weight:400;color:var(--sub)}
+#days a.now{background:var(--go);color:#fff}#days a.now span{color:#fff}
+#days a.past{opacity:.6}
+.day{padding-top:26px}
+.day>h2{font-size:21px;display:flex;align-items:center;gap:8px;margin-bottom:4px}
+.day>h2 b{font-size:13px;background:var(--go);color:#fff;border-radius:6px;padding:2px 8px}
+.meal{font-size:14px;color:var(--sub);margin-bottom:10px}
+.meal.self{color:#8a3b00;font-weight:700}
+article{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:12px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:14px;color:var(--sub)}
+.tag{background:var(--c);color:#fff;font-weight:700;border-radius:6px;padding:3px 9px}
+.topic{font-size:18px;font-weight:700;line-height:1.5;margin:12px 0 4px}
+.topic .sub{font-size:15px;font-weight:400}
+.t{margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}
+.t h3{font-size:14px;color:var(--c);margin-bottom:4px}
+.t p,.topic p{margin:2px 0}
+.t .li{padding-left:14px;text-indent:-14px}
+.t .hd{font-weight:700;margin-top:8px}
+.gap{height:8px}
+.wait{margin-top:12px;color:var(--sub);background:var(--bg);border-radius:9px;padding:12px;font-size:15px}
+.t .wait{margin-top:4px}
+.msg{padding:36px 0;color:var(--sub);text-align:center}
+footer{padding:26px 0 48px;font-size:14px;color:var(--sub)}
+#re{font:inherit;font-size:15px;font-weight:700;border:1.5px solid var(--go);color:var(--go);background:#fff;border-radius:9px;min-height:44px;padding:6px 16px;margin-top:10px;cursor:pointer}
+/* 머티리얼 디자인 */
+header{background:#fff;color:var(--ink);padding:28px 0 16px}
+h1{font-weight:500;font-size:26px}
+header p{color:var(--sub)}
+.rule{background:#fff;border:0;padding:0 0 8px}
+.rule .w{padding:0}
+.rule .w>*{margin-left:16px;margin-right:16px}
+.rule h2,.pick h2{font-weight:500;font-size:18px}
+.rule dl{background:#e8f0fe;border-radius:24px;padding:10px 18px}
+.rule dl>div+div{border-top:1px solid #c9dafc}
+.rule dt{color:#0842a0;font-weight:500}
+.pick{border:0;padding:16px 0 18px}
+.grid button,.grades button{border:1px solid #747775;border-radius:100px;font-weight:500;min-height:48px;transition:background .15s}
+.grid button:hover,.grades button:hover{background:#f1f3f4}
+.grid button[aria-pressed=true],.grid button[aria-pressed=true]:hover{background:var(--c);border-color:var(--c)}
+.grades{gap:0}
+.grades button{border-radius:0;margin-left:-1px}
+.grades button:first-child{border-radius:100px 0 0 100px;margin:0}
+.grades button:last-child{border-radius:0 100px 100px 0}
+.grades button[aria-pressed=true],.grades button[aria-pressed=true]:hover{background:#c2e7ff;color:#001d35;border-color:#747775}
+nav{border:0;box-shadow:0 1px 2px rgba(60,64,67,.3),0 1px 3px 1px rgba(60,64,67,.15)}
+#days a{font-weight:500;border-radius:16px;padding:5px 8px}
+.day>h2{font-weight:500;font-size:22px}
+.day>h2 b{border-radius:100px;font-weight:500;padding:2px 10px}
+.duty{font-weight:500}
+.todo{background:#fef7e0;border:0;border-radius:16px;padding:12px 16px}
+article{border:0;border-radius:20px;padding:18px;box-shadow:0 1px 2px rgba(60,64,67,.3),0 1px 3px 1px rgba(60,64,67,.12)}
+.tag{border-radius:100px;font-weight:500;padding:3px 12px}
+.topic{font-weight:500}.t h3{font-weight:500}
+.wait{border-radius:14px}
+#re{border:0;background:var(--go);color:#fff;font-weight:500;border-radius:100px;padding:6px 24px}
+button:focus-visible,a:focus-visible{outline-color:#0b57d0}
+</style>
+</head>
+<body>
+<header><div class="w"><h1>겨울방학 미술과 방과후 수업 안내</h1>
+<p>1월 4일(월)~22일(금)<br>1월 14일(목)은 수업이 없습니다.</p></div></header>
+<section class="rule"><div class="w"><h2>꼭 지켜 주세요</h2><dl>
+<div><dt>수업</dt><dd><b>9:00 ~ 16:40</b></dd></div>
+<div><dt>점심</dt><dd><b>12:00까지 급식실 입장 완료</b></dd></div>
+<div><dt>급식 없는 날</dt><dd><b>1/15(금)</b> 개인 식사</dd></div>
+<div><dt>종료 후</dt><dd>미술동 미운영</dd></div>
+<div><dt>실기실 정리</dt><dd>쓰레기 X</dd></div>
+</dl></div></section>
+<section class="pick"><div class="w"><h2>전공을 누르세요</h2>
+<div class="grid" id="majors" role="group" aria-label="전공"></div>
+<div class="grades" id="grades" role="group" aria-label="학년"></div>
+<p class="h" id="hint"></p></div></section>
+<nav aria-label="날짜 이동"><div class="w" id="days"></div></nav>
+<main class="w" id="list"><p class="msg">수업 내용을 불러오는 중입니다.</p></main>
+<footer class="w"><p id="stamp"></p><p>비어 있는 수업은 내용이 준비되는 대로 올립니다.</p><button id="re">새로고침</button></footer>
+<script>
+/* PUB_CSV: 구글시트 '웹에 게시'(전체보기 탭, CSV) 주소를 넣고 SNAP을 ""로 바꾸면 자동 반영됩니다. */
+const PUB_CSV="winter.csv", SNAP="2026-12-31T05:20+09:00";
+const YEAR=2027, SELF_MEAL=["1/15"];
+const DAY_NOTE={};
+
+const CLASSES=[
+ ["서양화1","서양화","1학년","seo"],["서양화2","서양화","2학년","seo"],
+ ["조소1","조소","1학년","jo"],["조소2","조소","2학년","jo"],
+ ["한국화1","한국화","1학년","han"],["한국화2","한국화","2학년","han"],
+ ["드로잉1 개체","드로잉 개체","1학년 디자인·한국화, 3학년","dra"],
+ ["드로잉1 인체","드로잉 인체","1학년 서양화·조소","dra"],
+ ["드로잉2","드로잉","2학년","dra"]];
+const $=i=>document.getElementById(i);
+const store={get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+// 전공별로 보여 줄 수업(드로잉은 전공 연계 조까지 포함)
+const MAJORS=[["전체",null,"go"],
+ ["서양화",["서양화1","서양화2","드로잉1 인체"],"seo"],["조소",["조소1","조소2","드로잉1 인체","드로잉2"],"jo"],
+ ["한국화",["한국화1","한국화2","드로잉1 개체"],"han"],["디자인",["드로잉1 개체","드로잉2"],"dis"],
+ ["드로잉",["드로잉1 개체","드로잉1 인체","드로잉2"],"dra"]];
+const GRADES=["전체 학년","1학년","2학년"];
+let rows=null, first=true, shown="";
+const q=new URLSearchParams(location.search),old=store.get("winter-pick")||[];
+let major=q.get("m")||old[0],grade=+(q.get("g")||(q.get("m")?0:old[1])||0);
+if(!MAJORS.some(x=>x[0]===major))major="전체";if(!GRADES[grade])grade=0;
+const show=k=>{const l=MAJORS.find(x=>x[0]===major)[1];return(!l||l.includes(k))&&(!grade||k.includes(grade))};
+
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+// "서양화1,2" -> 서양화1, 서양화2
+const keys=p=>{const m=p.match(/^(\D+)(\d(?:\s*,\s*\d)+)$/);return m?m[2].split(",").map(n=>m[1]+n.trim()):[p]};
+const label=p=>{const k=keys(p),c=CLASSES.find(x=>x[0]===k[0]);if(!c)return[p,"dra"];
+ return[k.length>1?c[1]+" 1·2학년":c[1]+" "+c[2].split(" ")[0],c[3]]};
+
+// 강사 입력을 읽기 쉽게 줄만 나눔(글자는 바꾸지 않음)
+function lines(s){return s.replace(/\r/g,"").replace(/[ \t]{3,}|\t+/g,"\n")
+ .replace(/([^\n])\s*(?=\d교시\s*-)/g,"$1\n").replace(/([^\n])\s*(?=소재\s*:)/g,"$1\n")
+ .replace(/([^\n])\s*(?=[12]학년\s*[:\-(])/g,"$1\n")
+ .split("\n").map(x=>x.trim()).join("\n").replace(/\n{2,}/g,"\n\n").trim().split("\n")}
+function text(box,s){lines(s).forEach(l=>{
+ if(!l)return box.append(el("div","gap"));
+ if(/^\[.+\]$/.test(l))box.append(el("p","hd",l.slice(1,-1)));
+ else if(/^-\s*/.test(l))box.append(el("p","li","· "+l.replace(/^-\s*/,"")));
+ else box.append(el("p","",l))})}
+
+function chips(){
+ const mk=(box,items,on,set)=>{box.textContent="";items.forEach(([t,c],i)=>{const b=el("button","",t);b.type="button";if(c)b.style.setProperty("--c",`var(--${c})`);
+  b.setAttribute("aria-pressed",on===i);b.onclick=()=>{set(i);store.set("winter-pick",[major,grade]);chips();draw();box.children[i].focus()};box.append(b)})};
+ mk($("majors"),MAJORS.map(x=>[x[0],x[2]]),MAJORS.findIndex(x=>x[0]===major),i=>major=MAJORS[i][0]);
+ mk($("grades"),GRADES.map(x=>[x]),grade,i=>grade=i);
+ $("hint").textContent=major==="전체"||major==="드로잉"?"고른 전공과 학년은 이 기기에 기억됩니다.":major==="디자인"?"디자인 전공은 드로잉 수업이 나옵니다.":major+" 수업과 "+major+" 전공이 함께하는 드로잉 수업이 나옵니다."}
+
+const md=d=>{const m=d.match(/(\d+)\/(\d+)/);return m?[+m[1],+m[2]]:[0,0]};
+function draw(){if(!rows)return;
+ const n=new Date(),today=n.getFullYear()*1e4+(n.getMonth()+1)*100+n.getDate();
+ const list=$("list"),nav=$("days");list.textContent="";nav.textContent="";
+ const use=rows.filter(r=>keys(r[1]).some(show));
+ const by=new Map();use.forEach(r=>{by.has(r[0])||by.set(r[0],[]);by.get(r[0]).push(r)});
+ let target=null;
+ [...by].sort((a,b)=>{const x=md(a[0]),y=md(b[0]);return x[0]-y[0]||x[1]-y[1]}).forEach(([d,rs])=>{
+  const [m,dd]=md(d),num=YEAR*1e4+m*100+dd,id=`d${m}-${dd}`,wk=(d.match(/\((.)\)/)||[])[1]||"";
+  const a=el("a",num===today?"now":num<today?"past":"",`${m}/${dd}`);a.href="#"+id;a.append(el("span","",num===today?"오늘":wk));nav.append(a);
+  if(!target&&num>=today)target=[id,a,num];
+  const s=el("section","day");s.id=id;const h=el("h2","",`${m}월 ${dd}일 ${wk}요일`);if(num===today)h.append(el("b","","오늘"));s.append(h);
+  const duty=[...new Set(rs.map(r=>r[3].trim()).filter(Boolean))];if(duty.length)s.append(el("p","duty","근무교사 "+duty.join(", ")+" 선생님"));
+  const self=SELF_MEAL.includes(`${m}/${dd}`);
+  s.append(el("p","meal"+(self?" self":""),self?"급식 없음 · 개인 식사":"점심 12:00까지 급식실 입장 완료"));
+  const nt=DAY_NOTE[`${m}/${dd}`];if(nt)s.append(el("p","todo",nt));
+  rs.forEach(r=>{const [name,c]=label(r[1]),card=el("article");card.style.setProperty("--c",`var(--${c})`);
+   const t=el("div","top");t.append(el("span","tag",name),el("span","",r[2]+" 강사"));card.append(t);
+   const [tp,am,pm]=[r[4],r[5],r[6]].map(x=>x.trim());
+   if(!tp&&!am&&!pm)card.append(el("p","wait","수업 내용을 준비하고 있습니다. 올라오면 여기에 표시됩니다."));
+   else{const q=el("div","topic");if(tp){lines(tp).forEach(l=>l&&q.append(el("p",/^소재\s*:/.test(l)?"sub":"",l.replace(/^주제\s*:\s*/,""))))}else q.append(el("p","sub","주제 준비 중"));card.append(q);
+    [["오전 9:00~11:50 (1~3교시)",am],["오후 12:50~16:40 (4~7교시)",pm]].forEach(([h,v])=>{const b=el("div","t");b.append(el("h3","",h));v?text(b,v):b.append(el("p","wait","준비 중입니다."));card.append(b)})}
+   s.append(card)});
+  list.append(s)});
+ if(!by.size)list.append(el("p","msg","고른 전공과 학년의 수업이 없습니다."));
+ if(first&&target){first=false;if(target[2]===today)document.getElementById(target[0]).scrollIntoView();$("days").scrollLeft=target[1].offsetLeft-$("days").offsetLeft-16}}
+
+function got(r){r=r.filter(x=>/\d+\/\d+/.test(x[0])&&x[1]);if(!r.length)return fail();
+ const j=JSON.stringify(r),t=SNAP?Date.parse(SNAP):Date.now();store.set("winter-data",{r,t});rows=r;
+ if(j!==shown){shown=j;draw()}stamp(t,"")}
+function stamp(t,w){const d=new Date(t),p=x=>String(x).padStart(2,"0");$("stamp").textContent=`${w}${d.getMonth()+1}월 ${d.getDate()}일 ${p(d.getHours())}:${p(d.getMinutes())} 기준`}
+function fail(){const s=store.get("winter-data");
+ if(s){if(!rows){rows=s.r;draw()}stamp(s.t,"지금은 연결되지 않아 저장된 내용을 보여 드립니다. ")}
+ else if(!rows)$("list").replaceChildren(el("p","msg","수업 내용을 불러오지 못했습니다. 인터넷 연결을 확인하고 아래 새로고침을 눌러 주세요."))}
+function csv(s){const o=[];let r=[],f="",q=false;for(let i=0;i<s.length;i++){const c=s[i];
+ if(q){if(c==='"'){if(s[i+1]==='"'){f+='"';i++}else q=false}else f+=c}
+ else if(c==='"')q=true;else if(c===","){r.push(f);f=""}else if(c==="\n"){r.push(f);o.push(r);r=[];f=""}else if(c!=="\r")f+=c}
+ if(f||r.length){r.push(f);o.push(r)}return o.map(x=>Array.from({length:7},(_,i)=>x[i]||""))}
+function load(){
+ return fetch(PUB_CSV+(PUB_CSV.includes("?")?"&":"?")+"_="+Date.now()).then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>got(csv(t))).catch(fail);}
+$("re").onclick=load;setInterval(()=>document.hidden||load(),180000);
+document.addEventListener("visibilitychange",()=>document.hidden||load());
+chips();load();
+</script>
+</body>
+</html>
