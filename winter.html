@@ -106,7 +106,7 @@ article{overflow:hidden}
 <section class="rule"><div class="w"><h2>꼭 지켜 주세요</h2><dl>
 <div><dt>수업</dt><dd><b>9:00 ~ 16:40</b></dd></div>
 <div><dt>점심</dt><dd><b>12:00까지 급식실 입장 완료</b></dd></div>
-<div><dt>급식 없는 날</dt><dd><b>1/22(금)</b> 개인 식사</dd></div>
+<div><dt>급식 없는 날</dt><dd><b>1/15(금)</b> 방과후 있음, 점심 급식 X (개인 식사)</dd></div>
 <div><dt>종료 후</dt><dd>미술동 미운영</dd></div>
 <div><dt>실기실 정리</dt><dd>쓰레기 X</dd></div>
 </dl></div></section>
@@ -120,7 +120,7 @@ article{overflow:hidden}
 <script>
 /* PUB_CSV: 구글시트 '웹에 게시'(전체보기 탭, CSV) 주소를 넣고 SNAP을 ""로 바꾸면 자동 반영됩니다. */
 const PUB_CSV="winter.csv", SNAP="2026-12-31T05:20+09:00";
-const YEAR=2027, SELF_MEAL=["1/22"];
+const YEAR=2027, SELF_MEAL=["1/15"];
 const DAY_NOTE={};
 
 const CLASSES=[
@@ -182,7 +182,7 @@ function draw(){if(!rows)return;
   const s=el("section","day");s.id=id;const h=el("h2","",`${m}월 ${dd}일 ${wk}요일`);if(num===today)h.append(el("b","","오늘"));s.append(h);
   const duty=[...new Set(rs.map(r=>r[3].trim()).filter(Boolean))];if(duty.length)s.append(el("p","duty","근무교사 "+duty.join(", ")+" 선생님"));
   const self=SELF_MEAL.includes(`${m}/${dd}`);
-  s.append(el("p","meal"+(self?" self":""),self?"급식 없음 · 개인 식사":"점심 12:00까지 급식실 입장 완료"));
+  s.append(el("p","meal"+(self?" self":""),self?"점심 급식 X · 개인 식사":"점심 12:00까지 급식실 입장 완료"));
   const nt=DAY_NOTE[`${m}/${dd}`];if(nt)s.append(el("p","todo",nt));
   rs.forEach(r=>{const [name,c]=label(r[1]),card=el("article");card.style.setProperty("--c",`var(--${c})`);
    const t=el("div","top");t.append(el("span","tag",name),el("span","who","강사명: "+r[2]));card.append(t);
